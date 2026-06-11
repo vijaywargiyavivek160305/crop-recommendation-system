@@ -35,8 +35,8 @@ It integrates real-time weather and soil APIs, ranks the top-N crops by confiden
 
 - **Exploratory Data Analysis** — crop distribution, correlation heatmaps, feature distributions
 - **Multi-model Training and Comparison** — 5 classifiers benchmarked with cross-validation
-- **Real-time Weather Fetching** — via [Open-Meteo API](https://open-meteo.com/) (free, no key needed)
-- **Soil Data Fetching** — via [ISRIC SoilGrids API](https://rest.isric.org/) (free, no key needed)
+- **Real-time Weather Fetching** — via [Open-Meteo API](https://open-meteo.com/) 
+- **Soil Data Fetching** — via [ISRIC SoilGrids API](https://rest.isric.org/) 
 - **Crop Ranking Engine** — returns Top-N crops with confidence scores
 - **Growth Roadmap Generator** — 8-step agronomic guide per recommended crop
 - **Full Pipeline Demo** — enter GPS coordinates and get crop recommendations end-to-end
@@ -91,17 +91,17 @@ The best model is selected automatically based on 5-fold cross-validation and sa
 ```
 crop-recommendation-system/
 │
-├── Crop_Recommendation_System.ipynb   # Main notebook
+├── Crop_Recommendation_System.ipynb   
 │
-├── crop_model.pkl                     # Saved best model
-├── scaler.pkl                         # Saved StandardScaler
-├── label_encoder.pkl                  # Saved LabelEncoder
+├── crop_model.pkl                     
+├── scaler.pkl                         
+├── label_encoder.pkl                  
 │
-├── eda_overview.png                   # Crop distribution + correlation heatmap
-├── feature_distributions.png         # Feature distributions for top 6 crops
-├── model_evaluation.png              # Accuracy comparison + confusion matrix
-├── feature_importance.png            # Random Forest feature importances
-└── recommendations.png               # Top crop recommendations bar chart
+├── eda_overview.png                   
+├── feature_distributions.png         
+├── model_evaluation.png             
+├── feature_importance.png            
+└── recommendations.png              
 ```
 
 ---
@@ -167,8 +167,6 @@ Rank  Crop        Confidence
 
 - Integrate higher-resolution weather APIs (OpenWeatherMap, NASA POWER)
 - Add commodity price forecasting for market-aware recommendations
-- Build a [Streamlit](https://streamlit.io/) or Flask web app for farmers
-- Add NDVI satellite imagery features via Google Earth Engine
 - Train on real ground-truth soil samples for production accuracy
 
 ---
